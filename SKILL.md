@@ -5,7 +5,7 @@ description: Use when creating, reproducing, editing, or inspecting SolidWorks p
 
 # SolidWorks 原生参数化建模与 DFMA
 
-版本 0.2.0 — 通用 CAD/DFMA 经验整合版。
+版本 0.2.2 — 补充原生作答冻结、复做及状态验证。
 
 把论文、尺寸说明或现有 CAD 转换为可编辑、可追溯、经过几何验证的模型。用户要求“可编辑”时，默认交付原生草图、尺寸、方程与功能特征；STEP 是交换和独立校验文件，不能用 Imported 实体代替所需的原生设计结构。
 
@@ -19,7 +19,8 @@ description: Use when creating, reproducing, editing, or inspecting SolidWorks p
 ## DFMA 与经验驱动入口
 
 - 对制造优化、零件重设计、钣金、装配、防错、夹具或排样任务，先读 [DFMA 设计与经验规则](references/dfma-design.md)，建立功能接口、候选工艺与权衡表，再建模。
-- 对编辑验证、批量案例、复盘及新题评估，读 [验证与经验闭环](references/evidence-loop.md)。不把历史课程题号、尺寸或答案视为通用规则。
+- 对编辑验证、批量案例、复盘及新题评估，读 [验证与经验闭环](references/evidence-loop.md)。按用户约定的原生交付完成逐题冻结后，才允许阅读参考答案；共享答案或跨题泄漏风险存在时仍须先冻结整批。不把历史课程题号、尺寸或答案视为通用规则。
+- 遇到共边排样、模具题、选边歧义、拆分权衡或仅有 CAD 的参考答案时，按 [Lab 练习复盘规则](references/lab-retrospective.md) 核对相应证据。
 - 只在当前任务需要时读取对应参考；新功能先做本机 API 小试件。未经实测不得标 PASS。
 
 ## 工作流程
